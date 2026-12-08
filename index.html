@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move your account’s work to UVA ChatGPT Edu | UVA migration guide</title>
+<meta name="description" content="Bring your conversations, files, projects, and working preferences into the University workspace so you can continue your work from one place.">
+<style>
+:root { color-scheme:light; --navy:#172e4d; --ink:#26384b; --muted:#485c71; --link:#14557e; --rule:#c9d3db; --accent:#e57200; --paper:#faf9f6; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.63 system-ui,"Segoe UI",sans-serif }
+.wrap { width:min(100% - 2.5rem,65rem); margin-inline:auto }
+header,footer { background:var(--navy); color:white }
+header { border-top:5px solid var(--accent); padding:1rem 0 2.7rem }
+header small { display:block; color:#eed3b2; letter-spacing:.05em; font-weight:700 }
+h1,h2 { font-family:Georgia,serif; font-weight:500; line-height:1.12; text-wrap:balance }
+h1 { max-width:19em; font-size:clamp(2.4rem,5vw,4.5rem); margin:1.7rem 0 .7rem }
+header p { color:#e5ebf1; max-width:49rem; margin:0; font-size:1.14rem }
+nav,.jump { display:flex; gap:.5rem 1.5rem; flex-wrap:wrap; padding:1rem 0; border-bottom:1px solid var(--rule) }
+a { color:var(--link); text-underline-offset:.22em }
+nav a,.cards a,.action { font-weight:700 }
+a[aria-current="page"] { color:var(--navy); text-decoration-thickness:3px; text-decoration-color:var(--accent) }
+a:focus-visible,summary:focus-visible { outline:3px solid #ba5000; outline-offset:4px }
+.skip { position:absolute; left:-10000px; background:white; padding:.5rem }
+.skip:focus { left:1rem }
+main { max-width:54rem; padding:1.1rem 0 3rem }
+section { margin:2.2rem 0; scroll-margin-top:1rem }
+h2 { color:var(--navy); font-size:clamp(1.65rem,3.3vw,2.25rem); margin:0 0 .8rem }
+h3 { color:var(--navy); margin:1.3rem 0 .3rem; line-height:1.28 }
+p { margin:.6rem 0 1rem }
+ol,ul { padding-left:1.5rem }
+li { margin:.55rem 0 }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:1rem }
+.cards article, details { background:white; border:1px solid var(--rule); border-radius:6px; padding:1rem 1.2rem }
+article h3 { margin:.1rem 0 .4rem }
+summary { color:var(--navy); font-weight:700; cursor:pointer }
+details { margin:.6rem 0 }
+.note,.prompt { background:#edf2f5; border-left:4px solid var(--accent); padding:.85rem 1.15rem; margin:1rem 0; }
+.prompt { background:white; font-family:Georgia,serif; font-size:1.07rem }
+table { width:100%; border-collapse:collapse; background:white; margin:.8rem 0 }
+th,td { text-align:left; vertical-align:top; padding:.7rem .8rem; border-bottom:1px solid var(--rule); overflow-wrap:anywhere }
+thead th { background:#e6edf1; color:var(--navy) }
+tbody th { color:var(--navy); font-weight:650 }
+.sources { color:var(--muted); font-size:.92rem }
+footer { padding:1.2rem 0; font-size:.92rem }
+footer a { color:#ffdcaf }
+@media(max-width:540px){.wrap{width:calc(100% - 1.6rem)}th,td{padding:.5rem .35rem}table{font-size:.92rem}nav{gap:.5rem 1rem}}
+
+.primary { display:inline-block; color:white; background:var(--navy); border-radius:4px; padding:.58rem 1rem; font-weight:700; text-decoration:none }
+.primary:hover { background:#304a69; text-decoration:underline }
+.buttons { display:flex; flex-wrap:wrap; gap:1rem; align-items:center }
+.route { margin:.8rem 0; border-left:4px solid var(--rule); scroll-margin-top:1rem }
+.route[open] { border-left-color:var(--accent) }
+.route summary { font-size:1.12rem }
+.route[open] summary { border-bottom:1px solid var(--rule); padding-bottom:.65rem; margin-bottom:.7rem }
+.route p:last-child { margin-bottom:.25rem }
+@media print { header,footer { background:white; color:var(--ink) } header p,header small,footer a { color:var(--ink) } nav,.jump,.buttons { display:none } h1 { font-size:2rem } }
+</style></head><body>
+<a class="skip" href="#main">Skip to guide</a>
+<header><div class="wrap"><small>A migration guide for the UVA community</small><h1>Move your account’s work to UVA ChatGPT Edu</h1><p>Bring your conversations, files, projects, and working preferences into the University workspace so you can continue your work from one place.</p></div></header>
+<div class="wrap"><nav aria-label="Guide pages">
+<a href="index.html" aria-current="page">Start here</a>
+<a href="move.html">Migration checklist</a>
+<a href="vocabulary.html">Claude → ChatGPT vocabulary</a>
+</nav><main id="main">
+<section><h2>Why move your whole workspace?</h2>
+<p>When a syllabus lives in a Claude project, its revision history sits in old chats, and its instructions live in memory, moving the syllabus alone leaves much of your work behind. A full move gives you a home in Edu for the files you use, the decisions that shaped them, and the workflows you rely on.</p>
+<p>UVA’s agreement covers University work in its ChatGPT workspace. OpenAI excludes Edu workspace content from model training by default. UVA announced broader access for Academic Division faculty, staff, and students beginning <strong>January 5, 2027</strong>. Use the ITS sign-in route and check the workspace name before adding files. <a href="https://studentaffairs.virginia.edu/communications/2026/ai-teaching-learning-and-research-uva-what-comes-next">UVA’s announcement</a> · <a href="https://in.virginia.edu/chatgpt">UVA ChatGPT access</a> · <a href="https://help.openai.com/en/articles/8590148-memory-in-chatgpt">OpenAI’s data guidance</a></p></section>
+<section><h2>Which account are you moving from?</h2><div class="cards">
+<article><h3>Personal Claude</h3><p>Export the chat history, save the original files and Artifacts, then rebuild your projects in Edu. If you used Cowork or Code, desktop import can do part of the move.</p><a href="move.html#personal-claude">Move from personal Claude →</a></article>
+<article><h3>UVA Claude</h3><p>Check export access with your unit. Account for both your own work and projects that others shared with you, including who needs access after the move.</p><a href="move.html#uva-claude">Move from UVA Claude →</a></article>
+<article><h3>Personal ChatGPT</h3><p>Check the email on your account. An eligible workspace merge can move much of your account at once. A separate login needs an export and a manual transfer.</p><a href="move.html#personal-chatgpt">Move from personal ChatGPT →</a></article></div></section>
+<section><h2>What a complete move looks like</h2>
+<p>You can reopen each project in Edu, find its source files and decisions, and run the tasks that depend on it. For anything the destination cannot reproduce, you have a readable copy, its location, and a record of what you can still do with it. An old link that only works while you are signed in to the original account still needs attention.</p>
+<p><strong>Start while you still have access.</strong> List the contents of the old account, then record the outcome of each item as you go. Keep personal-only material in personal storage and University material in an approved location for its classification. <a href="https://in.virginia.edu/uva-ai">UVA data guidance</a></p>
+<div class="buttons"><a class="primary" href="move.html">Open the migration checklist</a><a href="migration-inventory.csv" download>Download the inventory (CSV)</a></div></section>
+</main></div>
+<footer><div class="wrap">Inspired by Ruben Hassid, “Switch.” <em>How to AI</em> on Substack, December 4, 2026. <a href="https://ruben.substack.com/p/stay-on-chatgpt">Read the original essay.</a></div></footer>
+
+</body></html>

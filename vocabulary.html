@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude to ChatGPT Edu vocabulary | UVA migration guide</title>
+<meta name="description" content="Use this reference while you unpack the old account. Each row tells you where to put the work in Edu and how to recognize a successful transfer.">
+<style>
+:root { color-scheme:light; --navy:#172e4d; --ink:#26384b; --muted:#485c71; --link:#14557e; --rule:#c9d3db; --accent:#e57200; --paper:#faf9f6; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.63 system-ui,"Segoe UI",sans-serif }
+.wrap { width:min(100% - 2.5rem,65rem); margin-inline:auto }
+header,footer { background:var(--navy); color:white }
+header { border-top:5px solid var(--accent); padding:1rem 0 2.7rem }
+header small { display:block; color:#eed3b2; letter-spacing:.05em; font-weight:700 }
+h1,h2 { font-family:Georgia,serif; font-weight:500; line-height:1.12; text-wrap:balance }
+h1 { max-width:19em; font-size:clamp(2.4rem,5vw,4.5rem); margin:1.7rem 0 .7rem }
+header p { color:#e5ebf1; max-width:49rem; margin:0; font-size:1.14rem }
+nav,.jump { display:flex; gap:.5rem 1.5rem; flex-wrap:wrap; padding:1rem 0; border-bottom:1px solid var(--rule) }
+a { color:var(--link); text-underline-offset:.22em }
+nav a,.cards a,.action { font-weight:700 }
+a[aria-current="page"] { color:var(--navy); text-decoration-thickness:3px; text-decoration-color:var(--accent) }
+a:focus-visible,summary:focus-visible { outline:3px solid #ba5000; outline-offset:4px }
+.skip { position:absolute; left:-10000px; background:white; padding:.5rem }
+.skip:focus { left:1rem }
+main { max-width:54rem; padding:1.1rem 0 3rem }
+section { margin:2.2rem 0; scroll-margin-top:1rem }
+h2 { color:var(--navy); font-size:clamp(1.65rem,3.3vw,2.25rem); margin:0 0 .8rem }
+h3 { color:var(--navy); margin:1.3rem 0 .3rem; line-height:1.28 }
+p { margin:.6rem 0 1rem }
+ol,ul { padding-left:1.5rem }
+li { margin:.55rem 0 }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:1rem }
+.cards article, details { background:white; border:1px solid var(--rule); border-radius:6px; padding:1rem 1.2rem }
+article h3 { margin:.1rem 0 .4rem }
+summary { color:var(--navy); font-weight:700; cursor:pointer }
+details { margin:.6rem 0 }
+.note,.prompt { background:#edf2f5; border-left:4px solid var(--accent); padding:.85rem 1.15rem; margin:1rem 0; }
+.prompt { background:white; font-family:Georgia,serif; font-size:1.07rem }
+table { width:100%; border-collapse:collapse; background:white; margin:.8rem 0 }
+th,td { text-align:left; vertical-align:top; padding:.7rem .8rem; border-bottom:1px solid var(--rule); overflow-wrap:anywhere }
+thead th { background:#e6edf1; color:var(--navy) }
+tbody th { color:var(--navy); font-weight:650 }
+.sources { color:var(--muted); font-size:.92rem }
+footer { padding:1.2rem 0; font-size:.92rem }
+footer a { color:#ffdcaf }
+@media(max-width:540px){.wrap{width:calc(100% - 1.6rem)}th,td{padding:.5rem .35rem}table{font-size:.92rem}nav{gap:.5rem 1rem}}
+
+.primary { display:inline-block; color:white; background:var(--navy); border-radius:4px; padding:.58rem 1rem; font-weight:700; text-decoration:none }
+.primary:hover { background:#304a69; text-decoration:underline }
+.buttons { display:flex; flex-wrap:wrap; gap:1rem; align-items:center }
+.route { margin:.8rem 0; border-left:4px solid var(--rule); scroll-margin-top:1rem }
+.route[open] { border-left-color:var(--accent) }
+.route summary { font-size:1.12rem }
+.route[open] summary { border-bottom:1px solid var(--rule); padding-bottom:.65rem; margin-bottom:.7rem }
+.route p:last-child { margin-bottom:.25rem }
+@media print { header,footer { background:white; color:var(--ink) } header p,header small,footer a { color:var(--ink) } nav,.jump,.buttons { display:none } h1 { font-size:2rem } }
+</style></head><body>
+<a class="skip" href="#main">Skip to guide</a>
+<header><div class="wrap"><small>A migration guide for the UVA community</small><h1>Claude to ChatGPT Edu vocabulary</h1><p>Use this reference while you unpack the old account. Each row tells you where to put the work in Edu and how to recognize a successful transfer.</p></div></header>
+<div class="wrap"><nav aria-label="Guide pages">
+<a href="index.html">Start here</a>
+<a href="move.html">Migration checklist</a>
+<a href="vocabulary.html" aria-current="page">Claude → ChatGPT vocabulary</a>
+</nav><main id="main">
+<section><h2>Where each part of your account goes</h2>
+<table><thead><tr><th scope="col">In Claude</th><th scope="col">In ChatGPT Edu</th><th scope="col">What to move and check</th></tr></thead><tbody>
+<tr><th scope="row">Chats</th><td>Chats or project reference files</td><td>Supported recent Cowork or Code chats can appear as threads after desktop import. For ordinary Claude chats, preserve the full transcript with its title and date. Check that you can find both the first question and the last answer.</td></tr>
+<tr><th scope="row">Projects and project knowledge</th><td>Projects, instructions, and files</td><td>Create the project, copy its instructions, and add the original reference files. A Cowork or Code folder imported from your computer still depends on the underlying folder.</td></tr>
+<tr><th scope="row">Artifacts</th><td>Files, Canvas, or a working project</td><td>Save the actual document or source code. Open it independently of Claude. For an interactive Artifact, compare its behavior and preserve any data you need separately.</td></tr>
+<tr><th scope="row">Memory</th><td>Memory, project instructions, or a reference note</td><td>Review and copy Claude’s account-level memory. Use stable preferences in Edu’s personalization settings where enabled. Claude Code’s project memories are separately eligible for desktop import.</td></tr>
+<tr><th scope="row">Styles and preferences</th><td>Custom instructions and project instructions</td><td>Copy your writing rules and an example. Put general preferences in the workspace’s available personalization controls and project-specific rules in the project.</td></tr>
+<tr><th scope="row">Skills and reusable prompts</th><td>Skills in Work or Codex, or project instructions</td><td>Import eligible skills or copy their instructions and supporting files. Run a familiar example and compare the output with your saved version.</td></tr>
+<tr><th scope="row">Connectors</th><td>Connected apps or plugins</td><td>Check whether the service is available in Edu, which account is connected, and which files it can find. Use a known source to check access.</td></tr>
+<tr><th scope="row">Cowork and Claude Code</th><td>ChatGPT Work and Codex</td><td>Use desktop import on the computer where you did the work. Check every detected project, skill, and recent conversation against the inventory.</td></tr>
+<tr><th scope="row">Scheduled tasks</th><td>Tasks or schedules, where available</td><td>Record the prompt, time zone, frequency, and expected deliverable. Review the next scheduled run and check for duplicates in the old account.</td></tr>
+<tr><th scope="row">Shared projects and links</th><td>Project membership and new sharing links</td><td>Have the owner check the new audience, then ask a colleague to open the Edu project. Keep the original files in storage appropriate for the group.</td></tr>
+<tr><th scope="row">Research and model selection</th><td>Search, deep research, and available model choices</td><td>Preserve the underlying sources, citations, and prompts. Rerun a representative question and check whether the answer uses the correct sources.</td></tr>
+</tbody></table><p class="sources"><a href="https://support.claude.com/en/articles/9450526-export-your-claude-data">Claude exports and Artifacts</a> · <a href="https://learn.chatgpt.com/docs/import">Desktop import</a> · <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt">Edu projects</a> · <a href="https://help.openai.com/en/articles/8590148-memory-in-chatgpt">Memory</a> · <a href="https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex">Work and Codex</a></p></section>
+<section><h2>Keep your workflows usable after the move</h2>
+<p>Alongside each recurring task, keep its prompt, source files, and a finished example in an approved location. The first time you run it in Edu, compare the result with that example. If it misses a convention, add the convention to the project instructions. This gives the next person who opens the project the same starting point.</p>
+<a class="action" href="move.html#verify">Return to the final checks →</a></section></main></div>
+<footer><div class="wrap">Inspired by Ruben Hassid, “Switch.” <em>How to AI</em> on Substack, December 4, 2026. <a href="https://ruben.substack.com/p/stay-on-chatgpt">Read the original essay.</a></div></footer>
+
+</body></html>
