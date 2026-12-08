@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Troubleshoot a UVA ChatGPT move | UVA migration guide</title>
+<meta name="description" content="Choose the symptom that matches your screen. Each entry gives you a first check and a way to keep working.">
+<style>
+:root { color-scheme:light; --navy:#172e4d; --ink:#26384b; --muted:#485c71; --link:#14557e; --rule:#c9d3db; --accent:#e57200; --paper:#faf9f6; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.63 system-ui,"Segoe UI",sans-serif }
+.wrap { width:min(100% - 2.5rem,65rem); margin-inline:auto }
+header,footer { background:var(--navy); color:white }
+header { border-top:5px solid var(--accent); padding:1rem 0 2.7rem }
+header small { display:block; color:#eed3b2; letter-spacing:.05em; font-weight:700 }
+h1,h2 { font-family:Georgia,serif; font-weight:500; line-height:1.12; text-wrap:balance }
+h1 { max-width:19em; font-size:clamp(2.4rem,5vw,4.5rem); margin:1.7rem 0 .7rem }
+header p { color:#e5ebf1; max-width:49rem; margin:0; font-size:1.14rem }
+nav,.jump { display:flex; gap:.5rem 1.5rem; flex-wrap:wrap; padding:1rem 0; border-bottom:1px solid var(--rule) }
+a { color:var(--link); text-underline-offset:.22em }
+nav a,.cards a,.action { font-weight:700 }
+a[aria-current="page"] { color:var(--navy); text-decoration-thickness:3px; text-decoration-color:var(--accent) }
+a:focus-visible,summary:focus-visible { outline:3px solid #ba5000; outline-offset:4px }
+.skip { position:absolute; left:-10000px; background:white; padding:.5rem }
+.skip:focus { left:1rem }
+main { max-width:54rem; padding:1.1rem 0 3rem }
+section { margin:2.2rem 0; scroll-margin-top:1rem }
+h2 { color:var(--navy); font-size:clamp(1.65rem,3.3vw,2.25rem); margin:0 0 .8rem }
+h3 { color:var(--navy); margin:1.3rem 0 .3rem; line-height:1.28 }
+p { margin:.6rem 0 1rem }
+ol,ul { padding-left:1.5rem }
+li { margin:.55rem 0 }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:1rem }
+.cards article, details { background:white; border:1px solid var(--rule); border-radius:6px; padding:1rem 1.2rem }
+article h3 { margin:.1rem 0 .4rem }
+summary { color:var(--navy); font-weight:700; cursor:pointer }
+details { margin:.6rem 0 }
+.note,.prompt { background:#edf2f5; border-left:4px solid var(--accent); padding:.85rem 1.15rem; margin:1rem 0; }
+.prompt { background:white; font-family:Georgia,serif; font-size:1.07rem }
+table { width:100%; border-collapse:collapse; background:white; margin:.8rem 0 }
+th,td { text-align:left; vertical-align:top; padding:.7rem .8rem; border-bottom:1px solid var(--rule); overflow-wrap:anywhere }
+thead th { background:#e6edf1; color:var(--navy) }
+tbody th { color:var(--navy); font-weight:650 }
+.sources { color:var(--muted); font-size:.92rem }
+footer { padding:1.2rem 0; font-size:.92rem }
+footer a { color:#ffdcaf }
+@media(max-width:540px){.wrap{width:calc(100% - 1.6rem)}th,td{padding:.5rem .35rem}table{font-size:.92rem}nav{gap:.5rem 1rem}}
+
+.primary { display:inline-block; color:white; background:var(--navy); border-radius:4px; padding:.58rem 1rem; font-weight:700; text-decoration:none }
+.primary:hover { background:#304a69; text-decoration:underline }
+.buttons { display:flex; flex-wrap:wrap; gap:1rem; align-items:center }
+.route { margin:.8rem 0; border-left:4px solid var(--rule); scroll-margin-top:1rem }
+.route[open] { border-left-color:var(--accent) }
+.route summary { font-size:1.12rem }
+.route[open] summary { border-bottom:1px solid var(--rule); padding-bottom:.65rem; margin-bottom:.7rem }
+.route p:last-child { margin-bottom:.25rem }
+@media print { header,footer { background:white; color:var(--ink) } header p,header small,footer a { color:var(--ink) } nav,.jump,.buttons { display:none } h1 { font-size:2rem } }
+</style></head><body>
+<a class="skip" href="#main">Skip to guide</a>
+<header><div class="wrap"><small>A migration guide for the UVA community</small><h1>Troubleshoot a UVA ChatGPT move</h1><p>Choose the symptom that matches your screen. Each entry gives you a first check and a way to keep working.</p></div></header>
+<div class="wrap"><nav aria-label="Guide pages">
+<a href="index.html">Start here</a>
+<a href="first-steps.html">First 10 minutes</a>
+<a href="move.html">Migration checklist</a>
+<a href="vocabulary.html">Claude → ChatGPT vocabulary</a>
+<a href="skills.html">Migration skills</a>
+<a href="help.html" aria-current="page">Troubleshooting</a>
+</nav><main id="main">
+
+<section><h2>What do you see?</h2>
+<details class="route" id="workspace"><summary>I only see my personal workspace</summary><p>Use the <a href="https://in.virginia.edu/chatgpt">UVA ITS access instructions</a>, confirm which account is signed in, and open the workspace selector. If UVA is still missing, check eligibility and activation with the <a href="https://in.virginia.edu/helpdesk">UVA Help Desk</a>. Keep University files in their existing approved location while access is resolved.</p></details>
+<details><summary>My old chats disappeared after I switched</summary><p>Return to the original account and select the workspace that held the chats. Search by a distinctive title or phrase and check archived chats. If you uploaded a handoff, look in the destination conversation or project where you attached it. For a native migration, use the <a href="move.html#verify">missing-item checklist</a> and record the original title and approximate date.</p></details>
+<details><summary>UVA Claude has no Export data button</summary><p>Open the project or an existing conversation while you still have access. Run the <a href="skills.html#claude">Claude exporter</a>. If custom skills or past-chat search are unavailable, paste the <a href="skills.html#plain">ordinary-chat handoff prompt</a> into the actual thread containing the latest decision. Save required original files separately.</p></details>
+<details><summary>I can’t install a skill, or I uploaded the wrong file</summary><p>A ZIP from the <a href="skills.html#install">download page</a> goes in the application’s skill settings. The JSON produced by Claude goes into your UVA project chat as an attachment. If skill uploads are unavailable in your role, use the <a href="skills.html#plain">source prompt</a> and the <a href="skills.html#import">destination prompt</a>. For an organization-managed feature, check with your workspace administrator.</p></details>
+<details><summary>Edu knows the project name but misses our latest decision</summary><p>Find the original message where someone confirmed or corrected the decision. Add its date, title, and exact wording to the project brief, alongside any superseded decision. Save the revised brief in the destination project. Open a new chat there and ask for the decision and its source.</p></details>
+<details><summary>A file is listed, but nobody can open it</summary><p>A filename in a summary points to the original. Find the actual document in its approved storage location, verify the version, and add the file or an authorized link to the destination project. Test it from the new location. If you lack access, ask the owner to provide the appropriate copy or permissions.</p></details>
+<details><summary>I can use the project, but my colleague can’t</summary><p>Check the colleague’s signed-in workspace, the destination project’s member list, and permissions on the underlying document. Ask the colleague to open both the new project and one linked file using their own account. Record who owns the project and where the current original lives. <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt">ChatGPT project sharing</a></p></details></section>
+<section><h2>What to include in a help request</h2><p>For UVA access, start with the <a href="https://in.virginia.edu/helpdesk">UVA Help Desk</a>. For a school-managed Claude account, contact your unit’s IT team. Send the support team the details below. A redacted screenshot of the error can help.</p>
+<blockquote class="prompt">I’m moving from [service and workspace] to [destination workspace]. I was trying to [action]. At [time] on [web or desktop], I saw “[error or missing option].” I already checked [account, workspace, or project].</blockquote>
+<p>Describe the problem without including passwords, verification codes, or confidential document contents.</p></section>
+<script>
+function revealIssue(){const entry=document.getElementById(location.hash.slice(1));if(entry instanceof HTMLDetailsElement)entry.open=true;}
+revealIssue();window.addEventListener('hashchange',revealIssue);
+</script>
+</main></div>
+<footer><div class="wrap">Inspired by Ruben Hassid, “Switch.” <em>How to AI</em> on Substack, December 4, 2026. <a href="https://ruben.substack.com/p/stay-on-chatgpt">Read the original essay.</a></div></footer>
+
+</body></html>

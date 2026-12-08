@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your first 10 minutes in UVA ChatGPT | UVA migration guide</title>
+<meta name="description" content="Find the University workspace, try a staff task, and check the result against its source.">
+<style>
+:root { color-scheme:light; --navy:#172e4d; --ink:#26384b; --muted:#485c71; --link:#14557e; --rule:#c9d3db; --accent:#e57200; --paper:#faf9f6; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.63 system-ui,"Segoe UI",sans-serif }
+.wrap { width:min(100% - 2.5rem,65rem); margin-inline:auto }
+header,footer { background:var(--navy); color:white }
+header { border-top:5px solid var(--accent); padding:1rem 0 2.7rem }
+header small { display:block; color:#eed3b2; letter-spacing:.05em; font-weight:700 }
+h1,h2 { font-family:Georgia,serif; font-weight:500; line-height:1.12; text-wrap:balance }
+h1 { max-width:19em; font-size:clamp(2.4rem,5vw,4.5rem); margin:1.7rem 0 .7rem }
+header p { color:#e5ebf1; max-width:49rem; margin:0; font-size:1.14rem }
+nav,.jump { display:flex; gap:.5rem 1.5rem; flex-wrap:wrap; padding:1rem 0; border-bottom:1px solid var(--rule) }
+a { color:var(--link); text-underline-offset:.22em }
+nav a,.cards a,.action { font-weight:700 }
+a[aria-current="page"] { color:var(--navy); text-decoration-thickness:3px; text-decoration-color:var(--accent) }
+a:focus-visible,summary:focus-visible { outline:3px solid #ba5000; outline-offset:4px }
+.skip { position:absolute; left:-10000px; background:white; padding:.5rem }
+.skip:focus { left:1rem }
+main { max-width:54rem; padding:1.1rem 0 3rem }
+section { margin:2.2rem 0; scroll-margin-top:1rem }
+h2 { color:var(--navy); font-size:clamp(1.65rem,3.3vw,2.25rem); margin:0 0 .8rem }
+h3 { color:var(--navy); margin:1.3rem 0 .3rem; line-height:1.28 }
+p { margin:.6rem 0 1rem }
+ol,ul { padding-left:1.5rem }
+li { margin:.55rem 0 }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:1rem }
+.cards article, details { background:white; border:1px solid var(--rule); border-radius:6px; padding:1rem 1.2rem }
+article h3 { margin:.1rem 0 .4rem }
+summary { color:var(--navy); font-weight:700; cursor:pointer }
+details { margin:.6rem 0 }
+.note,.prompt { background:#edf2f5; border-left:4px solid var(--accent); padding:.85rem 1.15rem; margin:1rem 0; }
+.prompt { background:white; font-family:Georgia,serif; font-size:1.07rem }
+table { width:100%; border-collapse:collapse; background:white; margin:.8rem 0 }
+th,td { text-align:left; vertical-align:top; padding:.7rem .8rem; border-bottom:1px solid var(--rule); overflow-wrap:anywhere }
+thead th { background:#e6edf1; color:var(--navy) }
+tbody th { color:var(--navy); font-weight:650 }
+.sources { color:var(--muted); font-size:.92rem }
+footer { padding:1.2rem 0; font-size:.92rem }
+footer a { color:#ffdcaf }
+@media(max-width:540px){.wrap{width:calc(100% - 1.6rem)}th,td{padding:.5rem .35rem}table{font-size:.92rem}nav{gap:.5rem 1rem}}
+
+.primary { display:inline-block; color:white; background:var(--navy); border-radius:4px; padding:.58rem 1rem; font-weight:700; text-decoration:none }
+.primary:hover { background:#304a69; text-decoration:underline }
+.buttons { display:flex; flex-wrap:wrap; gap:1rem; align-items:center }
+.route { margin:.8rem 0; border-left:4px solid var(--rule); scroll-margin-top:1rem }
+.route[open] { border-left-color:var(--accent) }
+.route summary { font-size:1.12rem }
+.route[open] summary { border-bottom:1px solid var(--rule); padding-bottom:.65rem; margin-bottom:.7rem }
+.route p:last-child { margin-bottom:.25rem }
+@media print { header,footer { background:white; color:var(--ink) } header p,header small,footer a { color:var(--ink) } nav,.jump,.buttons { display:none } h1 { font-size:2rem } }
+</style></head><body>
+<a class="skip" href="#main">Skip to guide</a>
+<header><div class="wrap"><small>A migration guide for the UVA community</small><h1>Your first 10 minutes in UVA ChatGPT</h1><p>Find the University workspace, try a staff task, and check the result against its source.</p></div></header>
+<div class="wrap"><nav aria-label="Guide pages">
+<a href="index.html">Start here</a>
+<a href="first-steps.html" aria-current="page">First 10 minutes</a>
+<a href="move.html">Migration checklist</a>
+<a href="vocabulary.html">Claude → ChatGPT vocabulary</a>
+<a href="skills.html">Migration skills</a>
+<a href="help.html">Troubleshooting</a>
+</nav><main id="main">
+
+<section><h2>1. Find the workspace you intend to use</h2><p>Open <a href="https://in.virginia.edu/chatgpt">UVA ITS’s ChatGPT access page</a> and follow its sign-in instructions. In ChatGPT, open your profile or workspace menu and check which workspace is selected before adding University material. If it shows a personal workspace, select the University workspace if listed. <a href="help.html#workspace">I only see my personal workspace.</a></p>
+<p>UVA announced Academic Division access beginning January 5, 2027. If your appointment is with UVA Health or spans both divisions, confirm the appropriate service for your role and data with your unit’s IT team. <a href="https://studentaffairs.virginia.edu/communications/2026/ai-teaching-learning-and-research-uva-what-comes-next">University rollout announcement</a></p></section>
+<section><h2>2. Try a task you can verify</h2><p>Suppose a colleague asks which January session to attend for help setting up their account. Open <a href="https://ai.provost.virginia.edu/five-days-in-january">UVA’s public January training schedule</a>. Copy the schedule entries into a new chat, then add this request.</p>
+<blockquote class="prompt">Using only the schedule I pasted, draft a two-sentence reply to a colleague who needs help activating their UVA ChatGPT account. Give the session name and date. Include the room and start time only if the schedule provides them. Quote the line supporting your recommendation.</blockquote>
+<details><summary>Check your answer</summary><p>The published schedule lists the account setup clinic on Monday, January 11, 2027. January 12 is the introductory session for faculty and staff. Compare the room and time with the text you pasted. If those details are missing, a good reply directs your colleague to registration for logistics. Use the current schedule if an event changes.</p></details>
+<p><strong>Try it with your own role.</strong> Instructors can use a sample assignment and ask which instructions a student might interpret two ways. Researchers can use a public funding call and ask for deadlines with section references. In each case, check one answer against the original wording.</p></section>
+<section id="file"><h2>3. Decide whether to bring in a real file</h2><p>A public event notice makes a good first exercise. For a student submission, personnel document, clinical record, or unpublished research, check the data classification, the tool approved for that classification, and any applicable course, clinical, sponsor, or research restrictions before uploading. If the answer is unclear, keep using the public example while you consult the data owner or your unit’s IT team. <a href="https://ai.provost.virginia.edu/tools-and-training">UVA tool directory, use guidelines, and data protection standards</a></p></section>
+<section><h2>Choose what happens next</h2><ul><li><strong>Starting fresh?</strong> Begin with the next task you actually need to finish. You can use Edu without importing older material.</li><li><strong>Continuing one active project?</strong> Bring its current document, latest confirmed decision, next action, and the source supporting each. <a href="skills.html">Prepare a project handoff.</a></li><li><strong>Retiring an account?</strong> Inventory older conversations, files, and shared work before giving up access. <a href="move.html">Open the migration checklist.</a></li></ul></section>
+<section><h2>January 2027 help and training</h2><p>UVA lists a setup clinic on January 11, a faculty and staff introduction on January 12, a research session on January 13, and teaching sessions on January 14–15. <a href="https://ai.provost.virginia.edu/five-days-in-january">See the schedule and registration.</a> For later offerings, use the <a href="https://ai.provost.virginia.edu/tools-and-training">current training directory</a>.</p></section>
+</main></div>
+<footer><div class="wrap">Inspired by Ruben Hassid, “Switch.” <em>How to AI</em> on Substack, December 4, 2026. <a href="https://ruben.substack.com/p/stay-on-chatgpt">Read the original essay.</a></div></footer>
+
+</body></html>
