@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move a project with migration skills | UVA migration guide</title>
+<meta name="description" content="Download the skills, collect the decisions and files behind your work, and pick up the project in UVA ChatGPT Edu.">
+<style>
+:root { color-scheme:light; --navy:#172e4d; --ink:#26384b; --muted:#485c71; --link:#14557e; --rule:#c9d3db; --accent:#e57200; --paper:#faf9f6; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.63 system-ui,"Segoe UI",sans-serif }
+.wrap { width:min(100% - 2.5rem,65rem); margin-inline:auto }
+header,footer { background:var(--navy); color:white }
+header { border-top:5px solid var(--accent); padding:1rem 0 2.7rem }
+header small { display:block; color:#eed3b2; letter-spacing:.05em; font-weight:700 }
+h1,h2 { font-family:Georgia,serif; font-weight:500; line-height:1.12; text-wrap:balance }
+h1 { max-width:19em; font-size:clamp(2.4rem,5vw,4.5rem); margin:1.7rem 0 .7rem }
+header p { color:#e5ebf1; max-width:49rem; margin:0; font-size:1.14rem }
+nav,.jump { display:flex; gap:.5rem 1.5rem; flex-wrap:wrap; padding:1rem 0; border-bottom:1px solid var(--rule) }
+a { color:var(--link); text-underline-offset:.22em }
+nav a,.cards a,.action { font-weight:700 }
+a[aria-current="page"] { color:var(--navy); text-decoration-thickness:3px; text-decoration-color:var(--accent) }
+a:focus-visible,summary:focus-visible { outline:3px solid #ba5000; outline-offset:4px }
+.skip { position:absolute; left:-10000px; background:white; padding:.5rem }
+.skip:focus { left:1rem }
+main { max-width:54rem; padding:1.1rem 0 3rem }
+section { margin:2.2rem 0; scroll-margin-top:1rem }
+h2 { color:var(--navy); font-size:clamp(1.65rem,3.3vw,2.25rem); margin:0 0 .8rem }
+h3 { color:var(--navy); margin:1.3rem 0 .3rem; line-height:1.28 }
+p { margin:.6rem 0 1rem }
+ol,ul { padding-left:1.5rem }
+li { margin:.55rem 0 }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:1rem }
+.cards article, details { background:white; border:1px solid var(--rule); border-radius:6px; padding:1rem 1.2rem }
+article h3 { margin:.1rem 0 .4rem }
+summary { color:var(--navy); font-weight:700; cursor:pointer }
+details { margin:.6rem 0 }
+.note,.prompt { background:#edf2f5; border-left:4px solid var(--accent); padding:.85rem 1.15rem; margin:1rem 0; }
+.prompt { background:white; font-family:Georgia,serif; font-size:1.07rem }
+table { width:100%; border-collapse:collapse; background:white; margin:.8rem 0 }
+th,td { text-align:left; vertical-align:top; padding:.7rem .8rem; border-bottom:1px solid var(--rule); overflow-wrap:anywhere }
+thead th { background:#e6edf1; color:var(--navy) }
+tbody th { color:var(--navy); font-weight:650 }
+.sources { color:var(--muted); font-size:.92rem }
+footer { padding:1.2rem 0; font-size:.92rem }
+footer a { color:#ffdcaf }
+@media(max-width:540px){.wrap{width:calc(100% - 1.6rem)}th,td{padding:.5rem .35rem}table{font-size:.92rem}nav{gap:.5rem 1rem}}
+
+.primary { display:inline-block; color:white; background:var(--navy); border-radius:4px; padding:.58rem 1rem; font-weight:700; text-decoration:none }
+.primary:hover { background:#304a69; text-decoration:underline }
+.buttons { display:flex; flex-wrap:wrap; gap:1rem; align-items:center }
+.route { margin:.8rem 0; border-left:4px solid var(--rule); scroll-margin-top:1rem }
+.route[open] { border-left-color:var(--accent) }
+.route summary { font-size:1.12rem }
+.route[open] summary { border-bottom:1px solid var(--rule); padding-bottom:.65rem; margin-bottom:.7rem }
+.route p:last-child { margin-bottom:.25rem }
+@media print { header,footer { background:white; color:var(--ink) } header p,header small,footer a { color:var(--ink) } nav,.jump,.buttons { display:none } h1 { font-size:2rem } }
+</style></head><body>
+<a class="skip" href="#main">Skip to guide</a>
+<header><div class="wrap"><small>A migration guide for the UVA community</small><h1>Move a project with migration skills</h1><p>Download the skills, collect the decisions and files behind your work, and pick up the project in UVA ChatGPT Edu.</p></div></header>
+<div class="wrap"><nav aria-label="Guide pages">
+<a href="index.html">Start here</a>
+<a href="move.html">Migration checklist</a>
+<a href="vocabulary.html">Claude → ChatGPT vocabulary</a>
+<a href="skills.html" aria-current="page">Migration skills</a>
+</nav><main id="main">
+
+<section id="install"><h2>Install the skills once</h2>
+<p>The two ZIPs below install the tools. The JSON file you create afterward carries your project information. Use the accounts where you intend to read and write University work.</p>
+<div class="cards"><article><h3>In Claude</h3><p><a href="downloads/export-context-for-chatgpt.zip" download>Download the Claude exporter (ZIP)</a></p><p>Go to <strong>Customize → Skills → + → Create skill → Upload a skill</strong>. Select the ZIP and turn on <strong>Export Context for ChatGPT</strong>. Install it separately in each Claude account you use.</p></article>
+<article><h3>In UVA ChatGPT Edu</h3><p><a href="downloads/transfer-ai-context.zip" download>Download the ChatGPT importer (ZIP)</a></p><p>Select the UVA workspace. Open <strong>Plugins → Skills → Add → Upload from your computer</strong> and select the ZIP. If <strong>Transfer AI Context</strong> is already installed, open your destination project.</p></article></div>
+<p class="sources">Availability depends on workspace permissions. Claude skills also require code execution. <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude skill settings</a> · <a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">ChatGPT skill settings</a></p></section>
+<section id="claude"><h2>Start in your source account</h2>
+<h3>UVA Claude with no Export data option</h3><p>Open the project you want to continue. Run this command in a chat inside that project and download the JSON file or files Claude produces.</p>
+<blockquote class="prompt">Use Export Context for ChatGPT to move this project from UVA Claude to UVA ChatGPT. Include the latest decisions, open tasks, and original files I still need.</blockquote>
+<p>For general preferences, run the skill in a chat outside projects and ask for accessible saved memory. Repeat inside each relevant project. If history search is unavailable, open the existing thread that contains the work. <a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context">How Claude searches project chats</a></p>
+<h3>Personal Claude</h3><p>Use the same command inside the project and change the source to “personal Claude.” For a broader history, request your archive through <strong>Settings → Privacy → Export data</strong>. Choose the conversations intended for UVA before uploading them. Save needed original attachments and Artifacts separately. <a href="https://support.claude.com/en/articles/9450526-export-your-claude-data">What a personal Claude export contains</a></p></section>
+<section id="plain"><h2>ChatGPT Enterprise or a source without skills</h2>
+<p>Open the original project or thread and paste the prompt below. Save or copy its reply. Use this route for ChatGPT Enterprise, which has organization-managed data access, or for UVA Claude when custom skill uploads are disabled. <a href="https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data">Enterprise data access</a></p>
+<blockquote class="prompt">Prepare a handoff for my UVA ChatGPT project. Identify this source account, project, and conversation. Record the current goal, decisions I confirmed, corrections, open tasks, and working preferences. Give the supporting chat title, date, or filename when available. List original files to copy and anything you could not check. Return readable text.</blockquote></section>
+<section id="import"><h2>Resume the work in UVA ChatGPT</h2><ol>
+<li>Open or create the matching project in the UVA workspace. Attach the exported JSON files or paste the labeled text. Add the approved original documents the project needs.</li>
+<li>Run the command below. You can include material from multiple source accounts. The importer labels the evidence and flags conflicting decisions.</li></ol>
+<blockquote class="prompt">Use Transfer AI Context to import these handoffs. Give me the latest decision and its source, the next action, missing files, and any disagreement between accounts. Prepare a brief I can keep in this project.</blockquote>
+<p>If skills are unavailable in Edu, attach the same materials and say “Read these handoffs and prepare a project brief with the latest decisions, sources, open tasks, and missing files.” Save the brief among the project files for use in later chats.</p>
+<p><strong>Check the result.</strong> Open a fresh chat in the destination project and ask “What was our last decision, and where did it come from?” Compare the answer with the source. The handoff carries working context. To preserve exact wording or a deliverable, keep its transcript or original file as well. Review <a href="move.html#verify">the final migration checks</a>.</p></section>
+</main></div>
+<footer><div class="wrap">Inspired by Ruben Hassid, “Switch.” <em>How to AI</em> on Substack, December 4, 2026. <a href="https://ruben.substack.com/p/stay-on-chatgpt">Read the original essay.</a></div></footer>
+
+</body></html>
